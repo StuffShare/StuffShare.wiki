@@ -1,9 +1,9 @@
-	- Authentication and Security
-		- Users register by providing their name, e-mail, and password
-		- The e-mail and password are used to sign in
-		- Passwords are held in the database, and encrypted in case of a security flaw
-		- XSRF and XSS issues are prevented by calling Web2Py database functions
-		- SQL Injection is prevented by creating enunmated fields and calling Web2Py database functions
+Authentication and Security
+- Users register by providing their name, e-mail, and password
+- The e-mail and password are used to sign in
+- Passwords are held in the database, and encrypted in case of a security flaw
+- XSRF and XSS issues are prevented by calling Web2Py database functions
+- SQL Injection is prevented by creating enunmated fields and calling Web2Py database functions
 		
 	- Item List
 		- There are three types of item lists, each with a different level of visibility is specified when you create an item
