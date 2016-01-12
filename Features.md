@@ -27,3 +27,15 @@ Edit / Delete Items:
 - You can also delete an item completely if needed
 - StuffShare items also features integration with Google Maps API
 - The items in the location field are parsed and searched on an included 
+
+Friends
+- Users can add other users on StuffShare as friends
+- Users click “Add Friend” and search for the friend they wish to add
+- Users can then view the profiles of the user, and decide whether to add them or not
+- Adding the user will send a friend request, once the user accepts from the “Friend requests” screen, both users will be able to see each others’ items that have visibility marked as “friend.”
+- The friends can be viewed from the friends list page
+- Searching is done using keywords, results for both users and friends on the friend list can be sorted by their fields by clicking on the labels (ascending or descending)
+
+Querying Amazon and IMDB
+- On the lookup page, users can enter an ISBN-10 or ISBN-13, and the program will query Amazon to return the title, edition, author, publisher, publication date, and image links corresponding to that ISBN (if it is a valid ISBN that Amazon knows about).
+- On the lookup page, users can enter a movie title, and the program will query IMDB or omdbapi.com to find the corresponding movie -- the IMDB ID can then be used as a key to generate an IMDB link.
